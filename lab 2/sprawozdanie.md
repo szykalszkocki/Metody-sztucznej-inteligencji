@@ -31,4 +31,5 @@ W powtórnej ocenie na nowym, niezależnym zbiorze z etykietami sprawdzimy **nai
 - **Próg decyzji.** Po obejrzeniu wyników walidacji znaleźliśmy wyższy próg, który usunął jeden fałszywy alarm i wciąż wykrywał 20 z 20 spamów. Przyjmiemy wyższy próg, jeśli w powtórnej ocenie poprawi precyzję przy zachowaniu czułości wariantu bazowego.
 - **Skuteczność na innych wiadomościach.** Dane są małe, historyczne i obejmują wiadomości z jedną częścią tekstową. Na większej, nowszej próbce z trudniejszymi przykładami `ham` sprawdzimy oba rodzaje błędów. Jeśli część spamu będzie przeoczona przez nietypową pisownię, porównamy zliczenia słów ze zliczeniami krótkich fragmentów znaków.
 
-Aplikacja agenta — Codex (GPT‑6).
+Aplikacja agenta — Codex (GPT‑6.2 Sol; Tryb: Wysoki).
+Link:https://github.com/szykalszkocki/Metody-sztucznej-inteligencji/commit/58e0945f728430064db0e8a3616276383f442d12
