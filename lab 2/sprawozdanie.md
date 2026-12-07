@@ -8,7 +8,7 @@ Prototyp otrzymuje temat i treść wiadomości e-mail jako tekst, a zwraca kateg
 
 ## 2. Wybrane podejście i uzasadnienie
 
-Pliki należy odczytać parserem CSV, ponieważ treść wiadomości może zawierać przecinki i nowe linie. Kontrola 240 rekordów nie wykazała braków ani duplikatów. Zachowujemy oryginalne pliki i podział. Pole `text` będzie wejściem klasyfikatora, `label` posłuży do uczenia i oceny, a `message_id` pozwoli powiązać przewidywanie z wiadomością. [Opis danych](../lab%202/data/README.md)
+Pliki należy odczytać parserem CSV, ponieważ treść wiadomości może zawierać przecinki i nowe linie. Kontrola 240 rekordów nie wykazała braków ani duplikatów. Zachowujemy oryginalne pliki i podział. Pole `text` będzie wejściem klasyfikatora, `label` posłuży do uczenia i oceny, a `message_id` pozwoli powiązać przewidywanie z wiadomością. [Opis danych](data/README.md)
 
 Wybieramy **zliczenia pojedynczych słów i wielomianowy naiwny Bayes**. Wektor zliczeń zachowuje częstość słów, a pomija ich kolejność. Klasyfikator wykorzystuje zliczenia do oszacowania, które słowa są typowe dla każdej kategorii. To prosta reprezentacja dla 180 przykładów uczących.
 
